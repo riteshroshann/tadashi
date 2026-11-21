@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ritesh Roshan">
+<title>Continue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #000; --text: #222; --muted: #666; --rule: #e5e5e5; --bg: #fff; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { font: 400 18px/1.72 "IBM Plex Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+  .art {
+    position: fixed; top: 0; right: 0; width: 50vw; height: 100vh;
+    object-fit: cover; object-position: top right;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 22%);
+            mask-image: linear-gradient(to right, transparent, #000 22%);
+    animation: in 400ms ease-out both;
+  }
+  @keyframes in { from { opacity: 0; } }
+
+  main { position: relative; max-width: calc(720px + 7vw); padding: 56px 0 96px 7vw; }
+  header { display: flex; align-items: center; justify-content: space-between; }
+  .logo { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 30px; letter-spacing: -0.01em; }
+  .logo svg { width: 30px; height: 30px; }
+  nav { display: flex; gap: 24px; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 17px; }
+  nav a:hover { color: var(--ink); }
+
+  .eyebrow { margin: 96px 0 12px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.22em; color: #333; }
+  h1 { margin: 0 0 40px; font: 700 clamp(36px, 3.4vw, 48px)/1.1 "IBM Plex Sans Condensed", "IBM Plex Sans", sans-serif; letter-spacing: -0.02em; color: var(--ink); }
+  p { margin: 0 0 28px; max-width: 62ch; }
+  p a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+  .faq { margin-top: 64px; }
+  details { border-bottom: 1px solid var(--rule); }
+  summary { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; cursor: pointer; list-style: none; font-weight: 500; color: var(--ink); }
+  summary::-webkit-details-marker { display: none; }
+  summary svg { width: 16px; height: 16px; transition: transform 300ms ease; }
+  details[open] summary svg { transform: rotate(180deg); }
+  details p { margin: 0 0 20px; color: var(--text); }
+
+  @media (max-width: 900px) {
+    .art { position: relative; width: 100%; height: 56vh;
+      -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+              mask-image: linear-gradient(to bottom, #000 70%, transparent); }
+    main { padding: 24px 20px 64px; }
+    .eyebrow { margin-top: 48px; }
+  }
+</style>
+</head>
+<body>
+<img class="art" src="art.jpg" alt="Ink and watercolor sketch of crossing timber beams overgrown with violet blooms">
+<main>
+  <header>
+    <a class="logo" href="/">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10 4h12l7 12-7 12H10L3 16z"/><path d="M12 9h8l4 7-4 7h-8l-4-7z"/></svg>
+      Continue
+    </a>
+    <nav><a href="/blog">Blog</a><a href="/docs">Docs</a><a href="https://github.com/">GitHub</a></nav>
+  </header>
+
+  <div class="eyebrow">Thank you</div>
+  <h1>Continue has joined Cursor</h1>
+  <p>Continue was acquired by <a href="https://cursor.com">Cursor</a>. Our mission was always to ensure developers are amplified, not automated, and that commitment carries on in the work ahead.</p>
+  <p>It was an honor to build with the Continue community. Thank you to each and every one of you who helped us create a pioneering open-source coding agent.</p>
+  <p>What we built together pushed the boundaries of what AI developer tooling could be, and our open-source codebase remains freely available as a foundation for others.</p>
+
+  <section class="faq">
+    <div class="eyebrow" style="margin-top:0">FAQs</div>
+    <details>
+      <summary>Is the open source still available?<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6l5 5 5-5"/></svg></summary>
+      <p>Yes. The full codebase stays on GitHub under its original licence.</p>
+    </details>
+    <details>
+      <summary>What happened to my data?<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6l5 5 5-5"/></svg></summary>
+      <p>Your local configuration never left your machine, and hosted data was handled under the published policy.</p>
+    </details>
+  </section>
+</main>
+</body>
+</html>
