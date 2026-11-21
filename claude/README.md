@@ -27,6 +27,7 @@ The ones that define how work looks here. Reach for these first.
 | [atelier](skills/atelier/SKILL.md) | Award-level frontends |
 | [essentials](skills/essentials/SKILL.md) | What every site must ship before it is done |
 | [anatomy](skills/anatomy/SKILL.md) | Interactive isometric SVG figures |
+| [announcement-continue](skills/announcement-continue/SKILL.md) | Calm editorial announcement page with one full-bleed artwork |
 | [impeccable](skills/impeccable/SKILL.md) | Design critique and polish, on request only |
 | [ui-refine-loop](skills/ui-refine-loop/SKILL.md) | Unattended check and fix loop on one page |
 | [visual](skills/visual/SKILL.md) | One HTML page that recaps a branch, plan or system |
