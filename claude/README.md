@@ -14,6 +14,7 @@ The ones that define how work looks here. Reach for these first.
 | [onestyle](skills/onestyle/SKILL.md) | The house look, flows, voice and stack for every product |
 | [finish](skills/finish/SKILL.md) | Ghost effects from Helios and the 3D lanyard about page from Bespoke |
 | [folio](skills/folio/SKILL.md) | Every PDF, including lab records in the Amrita style |
+| [google-swe](skills/google-swe/SKILL.md) | Staff-engineer build spec PDF: cover, brief, engineering spec, release notes |
 | [explain](skills/explain/SKILL.md) | Softened STE prose, diagrams, HTML explainers, narrated videos |
 | [vibe](skills/vibe/SKILL.md) | The default writing voice |
 | [voice](skills/voice/SKILL.md) | The formal writing voice |
